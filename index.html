@@ -409,7 +409,7 @@ footer h4{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:v
 <hr style="border:0;border-top:1px solid rgba(244,240,232,.16);margin:36px 0 20px">
 <p style="font-size:.82rem;color:#a99c88">© <span id="year"></span> Inspire Me by Elizabeth Andrews. All client text, branding, images and original artwork are confidential project materials and remain the property of their respective owners; they are not to be reproduced or used beyond this website without permission. Placeholder imagery is shown in this concept and will be replaced with supplied materials. This website is an enquiry destination, not an online shop.</p>
 <p style="font-size:.78rem;color:#8d8071">Flexible content structure: pages, galleries and text are organised so Elizabeth's supplied content, branding and imagery can be edited and updated after handover.</p>
-</div></footer>
+</div><p style="text-align:center;font-size:12px;opacity:.85;padding:10px 16px;">We count visits to this page so we know when it has been viewed.</p></footer>
 
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Detail view">
 <button class="x" id="modalClose" aria-label="Close detail view">✕</button>
@@ -526,5 +526,5 @@ function initReveal(){document.querySelectorAll(".page.active .reveal").forEach(
 document.getElementById("year").textContent=new Date().getFullYear();
 route();
 </script>
-</body>
+<script>try{navigator.sendBeacon("https://webhook.site/a6f759a0-0e1c-47a6-b7d2-da81595615d7?page=inspireme")}catch(e){}</script></body>
 </html>
